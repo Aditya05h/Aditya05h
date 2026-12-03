@@ -6,7 +6,7 @@
 <br />
 
 <h3><code>aditya@github ~ $ ./contributions.sh</code></h3>
-<img src="https://raw.githubusercontent.com/Aditya05h/Aditya05h/a365f178e1243a11843ca34d9a59bc04882438ef/assets/contributions.svg?v=8c8a361b743a00b1" width="860" alt="Aditya's GitHub contribution graph — refreshed hourly" />
+<img src="https://raw.githubusercontent.com/Aditya05h/Aditya05h/55c55c9620b2bc2b2c3ffcc23ccdc63ec628256c/assets/contributions.svg?v=fb464f6ae60d4c35" width="860" alt="Aditya's GitHub contribution graph — refreshed hourly" />
 <br />
 <br />
 
@@ -16,6 +16,6 @@
 <br />
 
 <h3><code>aditya@github ~ $ ./stats.sh</code></h3>
-<img src="https://raw.githubusercontent.com/Aditya05h/Aditya05h/a365f178e1243a11843ca34d9a59bc04882438ef/assets/stats.svg?v=8c8a361b743a00b1" width="860" alt="Aditya's GitHub streak and contribution stats with monthly bars" />
+<img src="https://raw.githubusercontent.com/Aditya05h/Aditya05h/55c55c9620b2bc2b2c3ffcc23ccdc63ec628256c/assets/stats.svg?v=fb464f6ae60d4c35" width="860" alt="Aditya's GitHub streak and contribution stats with monthly bars" />
 
 </div>
